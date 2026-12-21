@@ -1,0 +1,6 @@
+spring:
+  application:
+    name: intake-service
+
+server:
+  port: 8081
